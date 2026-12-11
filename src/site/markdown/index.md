@@ -44,11 +44,8 @@ be necessary.
 I suggest to inspect the intermediate and final results and committing them into a version control system like Git.
 That ensures manual checks when they are regenerated, and minimizes regeneration.
 
-If you have questions, please don't hesitate to [contact me](https://www.stoerr.net/contact.html) , if you have fun you
-can also ask the
-[Helper for the AI based Code Generation Pipeline](https://chatgpt.com/g/g-zheGoARkR-helper-for-the-ai-based-code-generation-pipeline)
-which is an OpenAI GPT that is fed with all the documentation, or - if you have set up the OpenAI API key for it -
-you can ask it questions about itself with `aigenpipeline --helpai <question>`.
+If you have questions, [contact me](https://www.stoerr.net/contact.html) or, with an OpenAI API key configured,
+run `aigenpipeline --helpai "your question"` to ask the tool about itself.
 
 ## Some example usages
 
@@ -192,10 +189,8 @@ about the result or have it make suggestions how to improve the prompt. This mod
 recreate the conversation that lead to the output file and ask the AI for a clarification or suggestion in form of a
 chat continuation.
 
-It's also possible to ask the tool questions about itself - use the `-ha` / `--helpai` option with a question, and it
-tries to answer that from this documentation. There is also an
-[OpenAI GPT](https://chatgpt.com/g/g-zheGoARkR-ai-based-code-generation-pipeline-helper)
-that can be asked.
+With an OpenAI API key configured, use `aigenpipeline --helpai "your question"`
+to ask the tool about itself. It answers using this documentation.
 
 ## How can I download or install it?
 

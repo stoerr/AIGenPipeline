@@ -143,10 +143,8 @@ about the result or have it make suggestions how to improve the prompt. This mod
 recreate the conversation that lead to the output file and ask the AI for a clarification or suggestion in form of a
 chat continuation.
 
-It's also possible to ask the tool questions about itself - use the `-ha` / `--helpai` option with a question, and it 
-tries to answer that from this documentation. There is also an 
-[OpenAI GPT](https://chatgpt.com/g/g-zheGoARkR-ai-based-code-generation-pipeline-helper)
-that can be asked.
+With an OpenAI API key configured, use `aigenpipeline --helpai "your question"`
+to ask the tool about itself. It answers using this documentation.
 
 ## Command Usage
 
