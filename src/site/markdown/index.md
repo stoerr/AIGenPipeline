@@ -45,7 +45,7 @@ I suggest to inspect the intermediate and final results and committing them into
 That ensures manual checks when they are regenerated, and minimizes regeneration.
 
 If you have questions, [contact me](https://www.stoerr.net/contact.html) or, with an OpenAI API key configured,
-run `aigenpipeline --helpai "your question"` to ask the tool about itself.
+run `aigenpipeline --help-ai "your question"` to ask the tool about itself.
 
 ## Some example usages
 
@@ -189,7 +189,7 @@ about the result or have it make suggestions how to improve the prompt. This mod
 recreate the conversation that lead to the output file and ask the AI for a clarification or suggestion in form of a
 chat continuation.
 
-With an OpenAI API key configured, use `aigenpipeline --helpai "your question"`
+With an OpenAI API key configured, use `aigenpipeline --help-ai "your question"`
 to ask the tool about itself. It answers using this documentation.
 
 ## How can I download or install it?
@@ -224,7 +224,7 @@ Options:
 
   General options:
     -h, --help               Show this help message and exit.
-    -ha, --helpai <question> Answer a question about the tool from the text on its documentation site and exit.
+    -ha, --help-ai <question> Answer a question about the tool from the text on its documentation site and exit.
                              Use as last argument - rest of command line counts as question.
     --version                Show the version of the AIGenPipeline tool and exit.
     -c, --check              Only check if the output needs to be regenerated based on input versions without actually 
